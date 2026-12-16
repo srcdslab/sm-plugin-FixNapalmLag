@@ -8,7 +8,7 @@
 			{
 				"windows"	"68"
 				"linux"		"69"
-				"linux64"		"69"
+				"linux64"		"70"
 				"mac"		"69"
 			}
 		}
